@@ -13,11 +13,11 @@ export async function submitProducts(products: Product[]): Promise<{ success: bo
   // See README.md for a complete example.
   try {
     // The README provides instructions for setting up a backend on localhost:5000
-    const response = await fetch('http://localhost:5000/api/products', {
+    const response = await fetch('http://127.0.0.1:5000/api/products', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(products),
-    });
+    }) ;
     if (!response.ok) {
        const errorData = await response.json().catch(() => ({ error: 'Failed to parse error response from server.' }));
        throw new Error(errorData.error || 'Failed to submit products.');

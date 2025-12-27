@@ -7,7 +7,7 @@ CORS(app)
 
 # --- Database Configuration ---
 DB_USER = 'root'
-DB_PASSWORD = 'Pranitee@123'   # @ → %40
+DB_PASSWORD = 'Sanjana962010'   # @ → %40
 DB_HOST = 'localhost'
 DB_NAME = 'pricewise_db'
 
